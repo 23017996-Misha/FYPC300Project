@@ -1,0 +1,2 @@
+Upload Receipt,Receipt Name,Date/Time,Cardholder Name,Email,Card Number,Payment Type,Transaction Summary,timestamp
+.gradio\flagged\Upload Receipt\ce3657ebaaca89adcd0d\2024-06-20 HDFC Forex.pdf,C:\Users\syaf\AppData\Local\Temp\gradio\8992410f8ba0586142b321c52ddda177d477c86e404f0ead28597297a9775e4d\2024-06-20 HDFC Forex.pdf,2025-07-09 18:48:30,Card No. : 9987123123,,9987123123,,"{""headers"": [""Date"", ""Merchant"", ""Description"", ""Currency"", ""Amount Debited"", ""Balance"", ""Remarks""], ""data"": [], ""metadata"": null}",2025-07-09 18:48:32.213396

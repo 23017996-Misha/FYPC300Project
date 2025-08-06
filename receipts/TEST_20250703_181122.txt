@@ -1,0 +1,28 @@
+Receipt Name: TEST
+Processing Date: 2025-07-03 18:11:22
+Extracted Date: 07/03/2025
+Total: $32.00
+Merchant: QuickMart Demo Store
+
+--- Full Extracted Text ---
+DEMO RECEIPT - 20250428_172823.jpg
+================================
+Store: QuickMart Demo Store
+Date: 07/03/2025
+Time: 18:11:22
+
+Items:
+- Coffee Bean Blend    $12.99
+- Sandwich Combo       $8.50
+- Orange Juice         $3.25
+- Snack Pack          $4.75
+
+Subtotal:             $29.49
+Tax (8.5%):           $2.51
+--------------------------------
+TOTAL:                $32.00
+
+File processed: 20250428_172823.jpg
+File size: 2285882 bytes
+
+Thank you for your business!
